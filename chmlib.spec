@@ -47,7 +47,7 @@ This package contains the development files for %{name}.
 
 %prep
 %setup -q
-%patch1 -p0 -b .more_archs
+%patch 1 -p0 -b .more_archs
 
 %build
 %configure2_5x \
